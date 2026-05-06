@@ -1,0 +1,47 @@
+# =========================
+# Compilación
+# =========================
+*.o
+*.out
+*.exe
+*.dll
+
+# Carpeta de build/bin
+build/
+bin/
+
+# =========================
+# Archivos temporales
+# =========================
+*.log
+*.tmp
+*~
+
+# =========================
+# Sistemas operativos
+# =========================
+# Linux
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# =========================
+# IDEs / Editores
+# =========================
+
+# VS Code
+.vscode/
+
+# Zinjai
+*.layout
+*.depend
+
+# Code::Blocks
+*.cbp
+*.layout
+
+# Dev-C++
+*.dev
+
