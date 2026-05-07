@@ -45,3 +45,9 @@ Desktop.ini
 # Dev-C++
 *.dev
 
+# =========================
+# Datos del Programa
+# =========================
+# Ignorar los archivos de datos para que cada quien tenga sus propios registros
+*.dat
+data/

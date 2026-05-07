@@ -1,0 +1,11 @@
+# Forzar que todos los archivos de texto usen LF (formato Linux)
+* text=auto eol=lf
+
+# Asegurar que el código fuente siempre sea tratado como texto con LF
+*.c text eol=lf
+*.h text eol=lf
+Makefile text eol=lf
+*.md text eol=lf
+
+# Los archivos .dat son BINARIOS, Git no debe intentar "corregirlos"
+*.dat binary
