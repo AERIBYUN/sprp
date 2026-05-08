@@ -13,7 +13,7 @@ else
 endif
 
 # Encuentra todos los .c en src
-SRC = $(shell find src -name "*.c")
+SRC = src/main.c src/user.c
 
 # Genera los nombres de los .o dentro de build/
 OBJ = $(patsubst src/%.c, build/%.o, $(SRC))
